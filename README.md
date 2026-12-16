@@ -38,18 +38,20 @@ Instead of a backend booking form, I used direct WhatsApp links so patients can 
 The goal was to balance visual quality, accessibility, and loading performance on low-end phones.
 
 ## Project Structure
+
+```
 sehat-family-clinic/
 ├── index.html
 ├── style.css
 ├── script.js
 ├── README.md
 ├── screenshots/
-│ ├── mobile-360.png
-│ └── desktop-1280.png
+│ ├── mobile-360.webp
+│ └── desktop-1280.webp
 └── images/
-├── clinic.png
-└── doctorr.png
-
+├── clinic.webp
+└── doctorr.webp
+```
 
 ## How to Run
 
